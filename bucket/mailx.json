@@ -1,12 +1,12 @@
 {
-    "version": "0.5.3",
+    "version": "0.5.4",
     "description": "The local-first, AI-native email client—lightweight, fast, and built to unite all your inboxes effortlessly.",
     "homepage": "https://github.com/GuqierMcl/MailX",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.5.3/MailX_0.5.3_windows-x64-setup.exe#/dl.7z",
-            "hash": "dbc0235654c12051e096a84f5003d526205d86e7d1586452ee0db4943926aa0c"
+            "url": "https://github.com/GuqierMcl/MailX/releases/download/v0.5.4/MailX_0.5.4_windows-x64-setup.exe#/dl.7z",
+            "hash": "2d072d9239ed7e6d16d5b6848b184b526958ac37c2b5c09c61195d01afc36419"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Force -Recurse -ErrorAction Ignore",
