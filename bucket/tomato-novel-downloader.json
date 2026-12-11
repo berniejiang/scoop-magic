@@ -1,16 +1,16 @@
 {
-    "version": "2.5.1",
+    "version": "2.5.2",
     "description": "A downloader for Tomato Novel",
     "homepage": "https://github.com/zhongbai2333/Tomato-Novel-Downloader",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.1/TomatoNovelDownloader-Win64-v2.5.1.exe#/TomatoNovelDownloader.exe",
-            "hash": "0082aea93dfacf3a38609309dcc19f524a5278a58100dd203ec814e0701502b1"
+            "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.2/TomatoNovelDownloader-Win64-v2.5.2.exe#/TomatoNovelDownloader.exe",
+            "hash": "0bfbbcfee5e30e0c18f221b3c007fe18e98e037a39b9123dab3f930d394fda31"
         },
         "arm64": {
-            "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.1/TomatoNovelDownloader-WinArm64-v2.5.1.exe#/TomatoNovelDownloader.exe",
-            "hash": "e1d32adbcd2ed375e1d6d0453a63880f98685c05e2507a7e5701435eefaacafd"
+            "url": "https://github.com/zhongbai2333/Tomato-Novel-Downloader/releases/download/v2.5.2/TomatoNovelDownloader-WinArm64-v2.5.2.exe#/TomatoNovelDownloader.exe",
+            "hash": "22aa553dddefaa25ac9dd14c38222f9b2950adb6b6daf1151a3a9b7a88e3a008"
         }
     },
     "bin": "TomatoNovelDownloader.exe",
