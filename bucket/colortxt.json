@@ -1,12 +1,12 @@
 {
-    "version": "3.8.14",
+    "version": "3.8.18",
     "description": "A local TXT ebook reader with text highlighting features for a brand-new reading experience! It also supports mainstream e-book formats including .epub, and comes with practical functions such as chapter recognition, blank line compression, first-line indentation, text-to-speech and an AI reading assistant. Compatible with macOS, Windows and Linux.",
     "homepage": "https://github.com/ssnangua/ColorTxt",
     "license": "MPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ssnangua/ColorTxt/releases/download/v3.8.14/colortxt-3.8.14-Setup.exe#/dl.7z",
-            "hash": "18900b6546f9f15d57d495c982fd2b36359893915953f387a0c7a22edd545b07",
+            "url": "https://github.com/ssnangua/ColorTxt/releases/download/v3.8.18/colortxt-3.8.18-Setup.exe#/dl.7z",
+            "hash": "1eda874c17ae693e12e0678cbb60f67b10358c02b69dd4ff517484b20e87d655",
             "pre_install": "Expand-7ZipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\" -Removal"
         }
     },
