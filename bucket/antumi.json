@@ -1,0 +1,30 @@
+{
+    "version": "0.23.2",
+    "description": "Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+    "homepage": "https://github.com/flyhero/antumi",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/flyhero/antumi/releases/download/v0.23.2/Antumi-0.23.2-windows-x64.exe#/dl.7z",
+            "hash": "sha256:2d55911d8a573713767e60db3582bec1add064214c7c2f1340a7b5cbd5ffb503",
+            "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
+        }
+    },
+    "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse",
+    "shortcuts": [
+        [
+            "Antumi.exe",
+            "Antumi"
+        ]
+    ],
+    "checkver": {
+        "github": "github"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/flyhero/antumi/releases/download/v$version/Antumi-$version-windows-x64.exe#/dl.7z"
+            }
+        }
+    }
+}
