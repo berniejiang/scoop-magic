@@ -1,12 +1,12 @@
 {
-    "version": "2.8.4",
+    "version": "2.8.5",
     "description": "A free, elegant Markdown editor for macOS, Windows and Linux. Simple by design, always in sync with the file on disk.",
     "homepage": "https://github.com/marswaveai/ColaMD",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marswaveai/ColaMD/releases/download/v2.8.4/ColaMD-2.8.4-win-x64.zip#/dl.7z",
-            "hash": "8076f8f62df2ccb1acddfc19877147617bc67f58273bd46fd97ae2c5201ed11a"
+            "url": "https://github.com/marswaveai/ColaMD/releases/download/v2.8.5/ColaMD-2.8.5-win-x64.zip#/dl.7z",
+            "hash": "bd3fc6d5920f981791f0b37beae77205df31c02562415244a874976ef452b0f7"
         }
     },
     "shortcuts": [
