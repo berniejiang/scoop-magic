@@ -1,5 +1,5 @@
 {
-    "version": "0.1.33",
+    "version": "0.1.33-lite",
     "description": "SnowAir 轻雪是一套轻量的 Windows 截图与标注工具，覆盖截图、长截图、录屏、OCR 识别、标注与贴图。",
     "homepage": "https://github.com/CM-idea/SnowAir",
     "license": "Apache-2.0",
@@ -15,7 +15,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/CM-idea/SnowAir/releases/download/v0.1.33-lite/SnowAir-Lite.exe",
-            "hash": "sha256:aff3a29f3114fc1dd252014f171887fbf1775dc641a74b441a4b0a152845843d"
+            "hash": "aff3a29f3114fc1dd252014f171887fbf1775dc641a74b441a4b0a152845843d"
         }
     },
     "bin": [
