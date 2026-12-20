@@ -1,0 +1,31 @@
+{
+    "version": "0.8.2",
+    "description": "A fast, native, multi-engine database client built with Rust and GPUI.",
+    "homepage": "https://dbdelve.github.io/",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.8.2/dbdelve-0.8.2-windows-x86_64.zip",
+            "hash": "c454dd0df2532cfc1cf170938e6e9d320bc324d4f46486f838c3bc9b059a950e",
+            "extract_dir": "dbdelve-0.8.2-windows-x86_64"
+        }
+    },
+    "shortcuts": [
+        [
+            "dbdelve.exe",
+            "DBDelve"
+        ]
+    ],
+    "notes": "DBDelve is NOT portable.",
+    "checkver": {
+        "github": "https://github.com/ShayanAbbas1/dbdelve"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v$version/dbdelve-$version-windows-x86_64.zip",
+                "extract_dir": "dbdelve-$version-windows-x86_64"
+            }
+        }
+    }
+}
