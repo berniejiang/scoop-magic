@@ -1,25 +1,51 @@
 {
-    "version": "1.151.0.3",
-    "description": "Visual Studio Code, rebuilt in Rust.",
-    "homepage": "https://rscode.app",
+    "version": "1.151.0.4",
+    "description": "Visual Studio Code rebuilt in Rust on GPUI",
+    "homepage": "https://github.com/rokartur/rscode",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-win32-x64.zip",
-            "hash": "3a19bb94ab31f5fdb2cfc9873eb5562bc058aad4f81961d345ecd904225c88ae"
-        },
-        "arm64": {
-            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.3/RSCode-1.151.0.3-win32-arm64.zip",
-            "hash": "58f4eee216e97f536b3df66720eddf62b84a5062b5f1951e38330f027e2b23f7"
+            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.4/RSCode-1.151.0.4-win32-x64.zip",
+            "hash": "ef9d30cd3f6b132b5dff8a9d24e2389e123f3555647d0aa7aad3cb05a4a88f4b"
         }
     },
-    "bin": "rscode.exe",
-    "env_add_path": "bin",
+    "bin": "bin\\rscode.cmd",
     "shortcuts": [
         [
             "rscode.exe",
             "RSCode"
         ]
+    ],
+    "persist_external": [
+        [
+            "$env:USERPROFILE\\.rscode",
+            "user-data",
+            "directory"
+        ],
+        [
+            "$env:USERPROFILE\\.vscode-gpui-shared",
+            "shared",
+            "directory"
+        ]
+    ],
+    "post_install": [
+        "$helper = if ($bucket) { Join-Path $bucketsdir \"$bucket\\scripts\\persist-external.ps1\" }",
+        "if (!$helper -or -not (Test-Path -LiteralPath $helper)) { $helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path }",
+        "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+        ". $helper",
+        "Invoke-PersistExternalInstall -Manifest $manifest -PersistDir $persist_dir -Dir $dir"
+    ],
+    "pre_uninstall": [
+        "$helper = if ($bucket) { Join-Path $bucketsdir \"$bucket\\scripts\\persist-external.ps1\" }",
+        "if (!$helper -or -not (Test-Path -LiteralPath $helper)) { $helper = (Resolve-Path \"$bucketsdir/*/scripts/persist-external.ps1\" -ErrorAction SilentlyContinue | Select-Object -First 1).Path }",
+        "if (!$helper) { throw 'persist_external: persist-external.ps1 not found under scripts/ in any bucket' }",
+        ". $helper",
+        "Invoke-PersistExternalUninstall -Manifest $manifest -Dir $dir"
+    ],
+    "notes": [
+        "数据目录通过 persist_external 接到 scoop\\persist\\rscode 下，卸载时只删链接，加 -p 才清数据。",
+        "RSCode 默认把用户数据放 ~\\.rscode（设置、键位、片段、扩展、state.vscdb），共享状态放 ~\\.vscode-gpui-shared。",
+        "想从 VS Code / Cursor / VSCodium 迁移：首次启动会提示导入设置、键位、片段和扩展列表。"
     ],
     "checkver": {
         "github": "https://github.com/rokartur/rscode"
@@ -27,10 +53,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/rokartur/rscode/releases/download/v$version/RSCode-$version-win32-x64.zip"
-            },
-            "arm64": {
-                "url": "https://github.com/rokartur/rscode/releases/download/v$version/RSCode-$version-win32-arm64.zip"
+                "url": "https://github.com/rokartur/rscode/releases/download/v$version/RSCode-$version-win32-x64.zip",
+                "hash": {
+                    "url": "https://github.com/rokartur/rscode/releases/download/v$version/win32-x64.json",
+                    "jsonpath": "$.sha256hash"
+                }
             }
         }
     }
