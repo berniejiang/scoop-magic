@@ -1,0 +1,22 @@
+{
+    "version": "0.10.1",
+    "description": "GPU-rendered Git client designed for very large repositories.",
+    "homepage": "https://github.com/cmzy/geetree",
+    "depends": "git",
+    "notes": "Disable the in-app updater; update through Scoop.",
+    "url": "https://github.com/cmzy/geetree/releases/download/v0.10.1/GeeTree_x64-setup.exe#/dl.7z",
+    "hash": "6d9af500b16df6ad7c9617bafe462919a5b3a26b6b16d717aa094e1e45f702d2",
+    "shortcuts": [
+        [
+            "geetree.exe",
+            "GeeTree"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/cmzy/geetree/releases/download/v$version/GeeTree_x64-setup.exe#/dl.7z",
+        "hash": {
+            "mode": "github"
+        }
+    }
+}
