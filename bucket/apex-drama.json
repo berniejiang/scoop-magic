@@ -5,7 +5,7 @@
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.2/ApexDrama-1.10.2-windows-x64.zip/dl.7z",
+            "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.2/ApexDrama-1.10.2-windows-x64.zip#dl.7z",
             "hash": "sha256:6c9781a8c6ffe75d49826fa49feb8ab20a9a0d7898afbb5338b15412cabb0760"
         }
     },
@@ -19,7 +19,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v$version/ApexDrama-$version-windows-x64.zip/dl.7z"
+                "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v$version/ApexDrama-$version-windows-x64.zip#dl.7z"
             }
         }
     }
