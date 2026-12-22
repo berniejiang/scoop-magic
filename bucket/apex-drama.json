@@ -1,0 +1,26 @@
+{
+    "version": "1.10.2",
+    "description": "多端都能看的水果短剧客户端，免登录、免广告，支持真人剧、漫剧等，给你一流的播放体验。支持Windows、MacOS、Linux和安卓、IOS多端播放。ApexDrama(Apexduanju)",
+    "homepage": "https://github.com/Sxuan-Coder",
+    "license": "GPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v1.10.2/ApexDrama-1.10.2-windows-x64.zip/dl.7z",
+            "hash": "sha256:6c9781a8c6ffe75d49826fa49feb8ab20a9a0d7898afbb5338b15412cabb0760"
+        }
+    },
+    "shortcuts": [
+        [
+            "apexduanju.exe",
+            "ApexDuanju"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Sxuan-Coder/open-apex-drama/releases/download/v$version/ApexDrama-$version-windows-x64.zip/dl.7z"
+            }
+        }
+    }
+}
