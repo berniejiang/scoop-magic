@@ -1,12 +1,12 @@
 {
-    "version": "0.3.35",
+    "version": "0.3.39",
     "description": "A native control plane for Claude Code, Codex, Cursor, Devin and other coding agents",
     "homepage": "https://zeron.sh/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zeronsh/zeron/releases/download/v0.3.35/zeron-0.3.35-windows-x86_64.zip",
-            "hash": "5ab0c9573691d4ef1bfb64c4f147af30e0ea9c1ec9e9e79121c1d72e9876c42a"
+            "url": "https://github.com/zeronsh/zeron/releases/download/v0.3.39/zeron-0.3.39-windows-x86_64.zip",
+            "hash": "5c975758bfbda1289e3e74a76c32d72f5ff61feb2da4da9f9125485c20767955"
         }
     },
     "bin": "zeron.exe",
