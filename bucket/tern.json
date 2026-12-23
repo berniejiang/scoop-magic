@@ -1,12 +1,12 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
     "homepage": "https://github.com/stencil-hq/tern",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/stencil-hq/tern/releases/download/v1.0.2/Tern-1.0.2-windows-x86_64.zip#dl.7z",
-            "hash": "sha256:af42516b8f6bb35bcde9c9636af58da0db2b3d13d0c83bdcd334395dcb3878c1"
+            "url": "https://github.com/stencil-hq/tern/releases/download/v1.0.3/Tern-1.0.3-windows-x86_64.zip#dl.7z",
+            "hash": "046cf018100ca3800cc65b4b4e3f5dc0b21dd1f8ed2248488b81b0a81592c4de"
         }
     },
     "extract_dir": "tern",
