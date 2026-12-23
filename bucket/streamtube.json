@@ -1,12 +1,12 @@
 {
-    "version": "1.0.7",
+    "version": "1.2.0",
     "description": "Native YouTube client for Windows, Linux and Android, with SponsorBlock, DeArrow and Return YouTube Dislike built in. No ads, no tracking.",
     "homepage": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/download/v1.0.7/StreamTube-1.0.7-windows-x64.zip",
-            "hash": "95a38d46714a107d39c20cd78877503df891667ddd2b201a3569e674c5376169"
+            "url": "https://github.com/Avaneesh-Inamdar/Stream-Tube-Desktop/releases/download/v1.2.0/StreamTube-1.2.0-windows-x64.zip",
+            "hash": "69569a8b2b26ab9fb3edef0997f02f4b13c49658b8693fa2116c081cd9c3c3ee"
         }
     },
     "shortcuts": [
