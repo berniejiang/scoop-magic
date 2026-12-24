@@ -12,6 +12,7 @@
         "nimbra.exe",
         "nimbra-mcp.exe"
     ],
+    "persist": "data",
     "shortcuts": [
         [
             "nimbra.exe",
