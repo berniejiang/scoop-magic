@@ -1,13 +1,13 @@
 {
-    "version": "0.1.89",
+    "version": "0.1.90",
     "description": "Native email client supporting Gmail, Outlook, IMAP and JMAP.",
     "homepage": "https://nimbra.me",
     "license": "GPL-3.0",
     "suggest": {
         "Microsoft Edge WebView2": "extras/webview2"
     },
-    "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.89/Nimbra-Portable-0.1.89.zip",
-    "hash": "91e18c733bc5f22525980aecd03eaed3b33d131824f1763d114a2721cd874d75",
+    "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.90/Nimbra-Portable-0.1.90.zip",
+    "hash": "d4356908fecd5616611e376fb7bc5b7770420dbba450d0e8fa984f2ef19bb238",
     "bin": [
         "nimbra.exe",
         "nimbra-mcp.exe"
