@@ -1,12 +1,12 @@
 {
-    "version": "0.76.0",
+    "version": "0.78.0",
     "description": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (a 4 MB download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
     "homepage": "https://github.com/ihou/DiffCode",
     "license": "GPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ihou/DiffCode/releases/download/v0.76.0/DiffCode-windows-x64.zip#/dl.7z",
-            "hash": "33760f4595a2b19d5e5a6c3e3554fbd3117dff4e98e5f72381759543fe8adac6"
+            "url": "https://github.com/ihou/DiffCode/releases/download/v0.78.0/DiffCode-windows-x64.zip#/dl.7z",
+            "hash": "b66501b2aed83b3e8153a767cdcbceda3037f5b04f6b4590e670efedc0f3ba10"
         }
     },
     "extract_dir": "DiffCode",
