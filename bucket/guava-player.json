@@ -1,10 +1,10 @@
 {
-    "version": "0.10.10",
+    "version": "0.10.11",
     "description": "番果是适用于 Windows 和 macOS 的非官方红果短剧客户端。可以刷推荐、按条件找剧、从上次进度续播，也可以选择分集下载到本地。",
     "homepage": "https://github.com/it00021hot/hongguo-desktop",
     "license": "PolyForm-NC",
-    "url": "https://github.com/it00021hot/hongguo-desktop/releases/download/v0.10.10/guava-0.10.10-windows-x86_64-portable.zip#/dl.7z",
-    "hash": "8d1aa3002fbc08666cc3a52b6288ac80648adffb6ea716aad71a1f0d117f0faa",
+    "url": "https://github.com/it00021hot/hongguo-desktop/releases/download/v0.10.11/guava-0.10.11-windows-x86_64-portable.zip#/dl.7z",
+    "hash": "2076974cc671730afd2c4825d15a9b9a147a917918a5b54821ffa868ac4dc44c",
     "extract_dir": "guava",
     "shortcuts": [
         [
