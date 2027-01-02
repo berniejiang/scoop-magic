@@ -1,12 +1,12 @@
 {
-    "version": "2.2.2",
+    "version": "2.2.3",
     "description": "A modern remote terminal workspace.",
     "homepage": "https://github.com/nyakang/nyaterm",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nyakang/nyaterm/releases/download/v2.2.2/NyaTerm_2.2.2_windows_x64_portable.zip#/dl.7z",
-            "hash": "7ccb8c3d23610aadda86a09e9d73a6b56eecc79b9b2cf52d8a355d751e66cfbe"
+            "url": "https://github.com/nyakang/nyaterm/releases/download/v2.2.3/NyaTerm_2.2.3_windows_x64_portable.zip#/dl.7z",
+            "hash": "d20cc1addaffad03b84cda63ed04e8509a41aa64afce989a3a0f422d402749d1"
         }
     },
     "extract_dir": "NyaTerm-portable",
