@@ -1,12 +1,12 @@
 {
-    "version": "1.151.0.6",
+    "version": "1.151.0.7",
     "description": "Visual Studio Code rebuilt in Rust on GPUI",
     "homepage": "https://github.com/rokartur/rscode",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.6/RSCode-1.151.0.6-win32-x64.zip",
-            "hash": "837ab9af31c6e8f5157879b7ec904e8b88bcd01a4453ccdedb986e0ab5675143"
+            "url": "https://github.com/rokartur/rscode/releases/download/v1.151.0.7/RSCode-1.151.0.7-win32-x64.zip",
+            "hash": "f3053d10dfaeae2b4337d484b44c9328bd361cd870ce5b385d67d1c42087c8a5"
         }
     },
     "bin": "bin\\rscode.cmd",
